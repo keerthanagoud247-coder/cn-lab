@@ -1,0 +1,157 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\keert>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : domain.name
+   IPv6 Address. . . . . . . . . . . : 2401:4900:889d:a6a1:be0c:25d1:5681:c226
+   Temporary IPv6 Address. . . . . . : 2401:4900:889d:a6a1:511b:2515:8d4f:645f
+   Link-local IPv6 Address . . . . . : fe80::6f23:aa15:feb:9872%10
+   IPv4 Address. . . . . . . . . . . : 192.168.1.11
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::5e64:8eff:fee1:3d69%10
+                                       192.168.1.1
+
+C:\Users\keert>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-52SSK37S
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8851BE WiFi 6 802.11ax PCIe Adapter #2
+   Physical Address. . . . . . . . . : 2E-2E-89-C0-E4-B2
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8851BE WiFi 6 802.11ax PCIe Adapter #4
+   Physical Address. . . . . . . . . : 2A-2E-89-C0-E4-B2
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : domain.name
+   Description . . . . . . . . . . . : Realtek RTL8851BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 28-2E-89-C0-E4-B2
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2401:4900:889d:a6a1:be0c:25d1:5681:c226(Preferred)
+   Temporary IPv6 Address. . . . . . : 2401:4900:889d:a6a1:511b:2515:8d4f:645f(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::6f23:aa15:feb:9872%10(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.1.11(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 20 December 2026 11:30:27
+   Lease Expires . . . . . . . . . . : 21 December 2026 15:32:05
+   Default Gateway . . . . . . . . . : fe80::5e64:8eff:fee1:3d69%10
+                                       192.168.1.1
+   DHCP Server . . . . . . . . . . . : 192.168.1.1
+   DHCPv6 IAID . . . . . . . . . . . : 86519433
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2E-EF-44-9C-0C-37-96-55-E5-6B
+   DNS Servers . . . . . . . . . . . : 2401:4900:50:9::793
+                                       2401:4900:50:9::7c7
+                                       192.168.1.1
+                                       2401:4900:50:9::793
+                                       2401:4900:50:9::7c7
+   Primary WINS Server . . . . . . . : 192.168.1.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\keert>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\keert>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 2ms, Maximum = 2ms, Average = 2ms
+
+C:\Users\keert>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=19ms TTL=119
+Reply from 8.8.8.8: bytes=32 time=19ms TTL=119
+Reply from 8.8.8.8: bytes=32 time=17ms TTL=119
+Reply from 8.8.8.8: bytes=32 time=19ms TTL=119
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 17ms, Maximum = 19ms, Average = 18ms
+
+C:\Users\keert>nslookup google.com
+Server:  UnKnown
+Address:  2401:4900:50:9::793
+
+Non-authoritative answer:
+Name:    google.com.domain.name
+Addresses:  185.38.109.200
+          185.38.109.201
+          185.38.109.202
+          185.38.109.203
+          185.38.109.204
+          185.38.109.205
+          185.38.109.206
+          185.38.109.207
+          185.38.109.208
+          185.38.109.209
+
+
+C:\Users\keert>tracert google.com
+
+Tracing route to google.com [2404:6800:4007:804::200e]
+over a maximum of 30 hops:
+
+  1     1 ms    <1 ms     1 ms  2401:4900:889d:a6a1:5e64:8eff:fee1:3d69
+  2     *        *        *     Request timed out.
+  3     4 ms     3 ms     4 ms  2404:a800:3a00:2::20d
+  4    18 ms     *        *     2404:a800::92
+  5    22 ms    22 ms    21 ms  pnmaaa-ap-in-x0e.1e100.net [2404:6800:4007:804::200e]
+
+Trace complete.
+
+C:\Users\keert>getmac
+INFO: No network adapters found.
+
